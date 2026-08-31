@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+obj_detect_env/
+paddle_ocr_env/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local input videos
+data/*
+!data/.gitkeep
+
+# Generated runtime / inspection output
+outputs/
+
+# Temporary files
+*.tmp
+*.log
